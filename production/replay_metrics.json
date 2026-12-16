@@ -1,0 +1,70 @@
+{
+  "replay": {
+    "http_200": 1500,
+    "first_original_date": "2026-10-01 00:15:00",
+    "last_original_date": "2026-11-29 23:25:00",
+    "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330"
+  },
+  "journal_verification": {
+    "persisted_rows": 1500,
+    "distinct_opinion_ids": 1500,
+    "matches_original_chronological_order": true,
+    "timestamps_shared_by_additional_rows": 17
+  },
+  "predicted_labels": {
+    "negatif": 595,
+    "positif": 490,
+    "neutre": 415
+  },
+  "by_original_month": {
+    "2026-10": {
+      "opinions": 804,
+      "with_csat": 495,
+      "predicted_labels": {
+        "negatif": 302,
+        "positif": 283,
+        "neutre": 219
+      }
+    },
+    "2026-11": {
+      "opinions": 696,
+      "with_csat": 318,
+      "predicted_labels": {
+        "positif": 207,
+        "negatif": 293,
+        "neutre": 196
+      }
+    }
+  },
+  "csat": {
+    "logged_opinions": 1500,
+    "matched_opinions": 813,
+    "logged_opinions_without_survey": 687,
+    "share_of_logged_opinions_with_survey": 0.542,
+    "survey_opinions": 813,
+    "survey_opinions_without_prediction": 0,
+    "matched_by_label_and_score": {
+      "neutre": {
+        "3": 83,
+        "5": 11,
+        "4": 47,
+        "2": 67,
+        "1": 9
+      },
+      "positif": {
+        "5": 179,
+        "4": 78,
+        "2": 8,
+        "3": 6,
+        "1": 6
+      },
+      "negatif": {
+        "2": 101,
+        "1": 201,
+        "4": 6,
+        "3": 6,
+        "5": 5
+      }
+    }
+  }
+}

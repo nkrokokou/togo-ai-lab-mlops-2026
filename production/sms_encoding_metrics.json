@@ -1,0 +1,891 @@
+{
+  "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+  "production_dataset_sha256": "63002668ad105446d68c877195095f42339a447a961f2e9aa723e03770e6cbea",
+  "original_predictions_match_journal": true,
+  "groups": {
+    "all_sms": {
+      "opinions": 340,
+      "opinions_with_markers": 242,
+      "opinions_with_markers_after": 0,
+      "repaired_by_encoding": {
+        "cp1252": 242
+      },
+      "before": {
+        "tokens": 4540,
+        "unknown_tokens": 885,
+        "unknown_token_share": 0.1949339207048458,
+        "opinions_with_unknown_token": 250,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 130,
+          "positif": 111,
+          "neutre": 99
+        }
+      },
+      "after": {
+        "tokens": 4486,
+        "unknown_tokens": 328,
+        "unknown_token_share": 0.07311636201515827,
+        "opinions_with_unknown_token": 81,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 127,
+          "positif": 123,
+          "neutre": 90
+        }
+      },
+      "changed_predictions": 20,
+      "transition_matrix_rows_before_columns_after": {
+        "negatif": {
+          "negatif": 123,
+          "neutre": 1,
+          "positif": 6
+        },
+        "neutre": {
+          "negatif": 3,
+          "neutre": 88,
+          "positif": 8
+        },
+        "positif": {
+          "negatif": 1,
+          "neutre": 1,
+          "positif": 109
+        }
+      },
+      "frequent_unknown_forms_remaining": [
+        {
+          "token": "inscription",
+          "occurrences": 72
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 43
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 17
+        },
+        {
+          "token": "ne",
+          "occurrences": 17
+        },
+        {
+          "token": "numero",
+          "occurrences": 13
+        },
+        {
+          "token": "eleve",
+          "occurrences": 13
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 13
+        },
+        {
+          "token": "fils",
+          "occurrences": 12
+        },
+        {
+          "token": "faite",
+          "occurrences": 12
+        },
+        {
+          "token": "dix",
+          "occurrences": 12
+        },
+        {
+          "token": "minutes",
+          "occurrences": 12
+        },
+        {
+          "token": "choisir",
+          "occurrences": 10
+        },
+        {
+          "token": "etablissement",
+          "occurrences": 10
+        },
+        {
+          "token": "portail",
+          "occurrences": 10
+        },
+        {
+          "token": "sature",
+          "occurrences": 10
+        }
+      ],
+      "frequent_unknown_forms_reduced": [
+        {
+          "token": "tra",
+          "before": 45,
+          "after": 0
+        },
+        {
+          "token": "reau",
+          "before": 37,
+          "after": 0
+        },
+        {
+          "token": "daja",
+          "before": 30,
+          "after": 0
+        },
+        {
+          "token": "pia",
+          "before": 25,
+          "after": 0
+        },
+        {
+          "token": "ces",
+          "before": 25,
+          "after": 0
+        },
+        {
+          "token": "damarche",
+          "before": 22,
+          "after": 0
+        },
+        {
+          "token": "dalai",
+          "before": 22,
+          "after": 0
+        },
+        {
+          "token": "craation",
+          "before": 21,
+          "after": 0
+        },
+        {
+          "token": "nationalita",
+          "before": 18,
+          "after": 0
+        },
+        {
+          "token": "apra",
+          "before": 17,
+          "after": 0
+        },
+        {
+          "token": "raponse",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "token": "procadure",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "token": "impa",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "ts",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "envoyae",
+          "before": 14,
+          "after": 0
+        }
+      ]
+    },
+    "school_sms": {
+      "opinions": 89,
+      "opinions_with_markers": 69,
+      "opinions_with_markers_after": 0,
+      "repaired_by_encoding": {
+        "cp1252": 69
+      },
+      "before": {
+        "tokens": 1500,
+        "unknown_tokens": 477,
+        "unknown_token_share": 0.318,
+        "opinions_with_unknown_token": 87,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 47,
+          "neutre": 22,
+          "positif": 20
+        }
+      },
+      "after": {
+        "tokens": 1480,
+        "unknown_tokens": 328,
+        "unknown_token_share": 0.22162162162162163,
+        "opinions_with_unknown_token": 81,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 47,
+          "neutre": 21,
+          "positif": 21
+        }
+      },
+      "changed_predictions": 6,
+      "transition_matrix_rows_before_columns_after": {
+        "negatif": {
+          "negatif": 45,
+          "neutre": 0,
+          "positif": 2
+        },
+        "neutre": {
+          "negatif": 1,
+          "neutre": 20,
+          "positif": 1
+        },
+        "positif": {
+          "negatif": 1,
+          "neutre": 1,
+          "positif": 18
+        }
+      },
+      "frequent_unknown_forms_remaining": [
+        {
+          "token": "inscription",
+          "occurrences": 72
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 43
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 17
+        },
+        {
+          "token": "ne",
+          "occurrences": 17
+        },
+        {
+          "token": "numero",
+          "occurrences": 13
+        },
+        {
+          "token": "eleve",
+          "occurrences": 13
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 13
+        },
+        {
+          "token": "fils",
+          "occurrences": 12
+        },
+        {
+          "token": "faite",
+          "occurrences": 12
+        },
+        {
+          "token": "dix",
+          "occurrences": 12
+        },
+        {
+          "token": "minutes",
+          "occurrences": 12
+        },
+        {
+          "token": "choisir",
+          "occurrences": 10
+        },
+        {
+          "token": "etablissement",
+          "occurrences": 10
+        },
+        {
+          "token": "portail",
+          "occurrences": 10
+        },
+        {
+          "token": "sature",
+          "occurrences": 10
+        }
+      ],
+      "frequent_unknown_forms_reduced": [
+        {
+          "token": "daja",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "token": "pia",
+          "before": 11,
+          "after": 0
+        },
+        {
+          "token": "ces",
+          "before": 11,
+          "after": 0
+        },
+        {
+          "token": "reau",
+          "before": 11,
+          "after": 0
+        },
+        {
+          "token": "atablissement",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "numaro",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "ala",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "ve",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "tra",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "raponse",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "satura",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "rentrae",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "acole",
+          "before": 7,
+          "after": 0
+        },
+        {
+          "token": "envoyae",
+          "before": 6,
+          "after": 0
+        },
+        {
+          "token": "dalai",
+          "before": 5,
+          "after": 0
+        }
+      ]
+    },
+    "other_services_sms": {
+      "opinions": 251,
+      "opinions_with_markers": 173,
+      "opinions_with_markers_after": 0,
+      "repaired_by_encoding": {
+        "cp1252": 173
+      },
+      "before": {
+        "tokens": 3040,
+        "unknown_tokens": 408,
+        "unknown_token_share": 0.13421052631578947,
+        "opinions_with_unknown_token": 163,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 83,
+          "positif": 91,
+          "neutre": 77
+        }
+      },
+      "after": {
+        "tokens": 3006,
+        "unknown_tokens": 0,
+        "unknown_token_share": 0.0,
+        "opinions_with_unknown_token": 0,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 80,
+          "positif": 102,
+          "neutre": 69
+        }
+      },
+      "changed_predictions": 14,
+      "transition_matrix_rows_before_columns_after": {
+        "negatif": {
+          "negatif": 78,
+          "neutre": 1,
+          "positif": 4
+        },
+        "neutre": {
+          "negatif": 2,
+          "neutre": 68,
+          "positif": 7
+        },
+        "positif": {
+          "negatif": 0,
+          "neutre": 0,
+          "positif": 91
+        }
+      },
+      "frequent_unknown_forms_remaining": [],
+      "frequent_unknown_forms_reduced": [
+        {
+          "token": "tra",
+          "before": 36,
+          "after": 0
+        },
+        {
+          "token": "reau",
+          "before": 26,
+          "after": 0
+        },
+        {
+          "token": "craation",
+          "before": 21,
+          "after": 0
+        },
+        {
+          "token": "damarche",
+          "before": 20,
+          "after": 0
+        },
+        {
+          "token": "nationalita",
+          "before": 18,
+          "after": 0
+        },
+        {
+          "token": "dalai",
+          "before": 17,
+          "after": 0
+        },
+        {
+          "token": "pia",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "ces",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "daja",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "apra",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "impa",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "ts",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "raactivita",
+          "before": 12,
+          "after": 0
+        },
+        {
+          "token": "aquipe",
+          "before": 12,
+          "after": 0
+        },
+        {
+          "token": "procadure",
+          "before": 11,
+          "after": 0
+        }
+      ]
+    },
+    "2026-10": {
+      "opinions": 180,
+      "opinions_with_markers": 138,
+      "opinions_with_markers_after": 0,
+      "repaired_by_encoding": {
+        "cp1252": 138
+      },
+      "before": {
+        "tokens": 2409,
+        "unknown_tokens": 501,
+        "unknown_token_share": 0.20797011207970112,
+        "opinions_with_unknown_token": 139,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "positif": 68,
+          "negatif": 63,
+          "neutre": 49
+        }
+      },
+      "after": {
+        "tokens": 2377,
+        "unknown_tokens": 180,
+        "unknown_token_share": 0.07572570466975179,
+        "opinions_with_unknown_token": 47,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "positif": 75,
+          "negatif": 61,
+          "neutre": 44
+        }
+      },
+      "changed_predictions": 13,
+      "transition_matrix_rows_before_columns_after": {
+        "negatif": {
+          "negatif": 58,
+          "neutre": 1,
+          "positif": 4
+        },
+        "neutre": {
+          "negatif": 3,
+          "neutre": 42,
+          "positif": 4
+        },
+        "positif": {
+          "negatif": 0,
+          "neutre": 1,
+          "positif": 67
+        }
+      },
+      "frequent_unknown_forms_remaining": [
+        {
+          "token": "inscription",
+          "occurrences": 40
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 28
+        },
+        {
+          "token": "choisir",
+          "occurrences": 8
+        },
+        {
+          "token": "etablissement",
+          "occurrences": 8
+        },
+        {
+          "token": "numero",
+          "occurrences": 8
+        },
+        {
+          "token": "eleve",
+          "occurrences": 8
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 8
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 8
+        },
+        {
+          "token": "ne",
+          "occurrences": 8
+        },
+        {
+          "token": "plus",
+          "occurrences": 6
+        },
+        {
+          "token": "besoin",
+          "occurrences": 6
+        },
+        {
+          "token": "queue",
+          "occurrences": 6
+        },
+        {
+          "token": "ecole",
+          "occurrences": 6
+        },
+        {
+          "token": "portail",
+          "occurrences": 4
+        },
+        {
+          "token": "sature",
+          "occurrences": 4
+        }
+      ],
+      "frequent_unknown_forms_reduced": [
+        {
+          "token": "tra",
+          "before": 31,
+          "after": 0
+        },
+        {
+          "token": "daja",
+          "before": 21,
+          "after": 0
+        },
+        {
+          "token": "pia",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "token": "ces",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "token": "reau",
+          "before": 15,
+          "after": 0
+        },
+        {
+          "token": "dalai",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "damarche",
+          "before": 13,
+          "after": 0
+        },
+        {
+          "token": "procadure",
+          "before": 10,
+          "after": 0
+        },
+        {
+          "token": "raactivita",
+          "before": 10,
+          "after": 0
+        },
+        {
+          "token": "aquipe",
+          "before": 10,
+          "after": 0
+        },
+        {
+          "token": "envoyae",
+          "before": 10,
+          "after": 0
+        },
+        {
+          "token": "apra",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "craation",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "nationalita",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "passa",
+          "before": 9,
+          "after": 0
+        }
+      ]
+    },
+    "2026-11": {
+      "opinions": 160,
+      "opinions_with_markers": 104,
+      "opinions_with_markers_after": 0,
+      "repaired_by_encoding": {
+        "cp1252": 104
+      },
+      "before": {
+        "tokens": 2131,
+        "unknown_tokens": 384,
+        "unknown_token_share": 0.18019709056780855,
+        "opinions_with_unknown_token": 111,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 67,
+          "positif": 43,
+          "neutre": 50
+        }
+      },
+      "after": {
+        "tokens": 2109,
+        "unknown_tokens": 148,
+        "unknown_token_share": 0.07017543859649122,
+        "opinions_with_unknown_token": 34,
+        "opinions_with_empty_vector": 0,
+        "predicted_labels": {
+          "negatif": 66,
+          "positif": 48,
+          "neutre": 46
+        }
+      },
+      "changed_predictions": 7,
+      "transition_matrix_rows_before_columns_after": {
+        "negatif": {
+          "negatif": 65,
+          "neutre": 0,
+          "positif": 2
+        },
+        "neutre": {
+          "negatif": 0,
+          "neutre": 46,
+          "positif": 4
+        },
+        "positif": {
+          "negatif": 1,
+          "neutre": 0,
+          "positif": 42
+        }
+      },
+      "frequent_unknown_forms_remaining": [
+        {
+          "token": "inscription",
+          "occurrences": 32
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 15
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 9
+        },
+        {
+          "token": "ne",
+          "occurrences": 9
+        },
+        {
+          "token": "fils",
+          "occurrences": 8
+        },
+        {
+          "token": "faite",
+          "occurrences": 8
+        },
+        {
+          "token": "dix",
+          "occurrences": 8
+        },
+        {
+          "token": "minutes",
+          "occurrences": 8
+        },
+        {
+          "token": "portail",
+          "occurrences": 6
+        },
+        {
+          "token": "sature",
+          "occurrences": 6
+        },
+        {
+          "token": "depuis",
+          "occurrences": 6
+        },
+        {
+          "token": "rentree",
+          "occurrences": 6
+        },
+        {
+          "token": "numero",
+          "occurrences": 5
+        },
+        {
+          "token": "eleve",
+          "occurrences": 5
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 5
+        }
+      ],
+      "frequent_unknown_forms_reduced": [
+        {
+          "token": "reau",
+          "before": 22,
+          "after": 0
+        },
+        {
+          "token": "tra",
+          "before": 14,
+          "after": 0
+        },
+        {
+          "token": "craation",
+          "before": 12,
+          "after": 0
+        },
+        {
+          "token": "raponse",
+          "before": 11,
+          "after": 0
+        },
+        {
+          "token": "pia",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "ces",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "daja",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "nationalita",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "talacharger",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "damarche",
+          "before": 9,
+          "after": 0
+        },
+        {
+          "token": "durae",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "validita",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "apra",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "dalai",
+          "before": 8,
+          "after": 0
+        },
+        {
+          "token": "impa",
+          "before": 6,
+          "after": 0
+        }
+      ]
+    }
+  }
+}

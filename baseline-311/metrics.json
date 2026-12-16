@@ -1,0 +1,79 @@
+{
+  "dataset_sha256": "4a13d159f7954b9c5378acd74b8bffbe61f5c7a7b63878716e2a02e52a4c76c1",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.3.2",
+    "joblib": "1.3.2"
+  },
+  "split": {
+    "test_start": "2026-09-01",
+    "test_end_exclusive": "2026-10-01",
+    "train_before_overlap_filter": 4002,
+    "removed_for_overlap": 560,
+    "train": 3442,
+    "test": 518,
+    "unique_normalized_test_texts": 467
+  },
+  "macro_f1": 0.9138772111781114,
+  "majority_baseline": {
+    "label": "positif",
+    "macro_f1": 0.18902720147533425
+  },
+  "per_class": {
+    "negatif": {
+      "precision": 0.888268156424581,
+      "recall": 0.9137931034482759,
+      "f1-score": 0.9008498583569406,
+      "support": 174.0
+    },
+    "neutre": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9064748201438849,
+      "f1-score": 0.9097472924187725,
+      "support": 139.0
+    },
+    "positif": {
+      "precision": 0.9402985074626866,
+      "recall": 0.9219512195121952,
+      "f1-score": 0.9310344827586208,
+      "support": 205.0
+    },
+    "accuracy": 0.915057915057915,
+    "macro avg": {
+      "precision": 0.9138700473827125,
+      "recall": 0.9140730477014519,
+      "f1-score": 0.9138772111781114,
+      "support": 518.0
+    },
+    "weighted avg": {
+      "precision": 0.9155075226370439,
+      "recall": 0.915057915057915,
+      "f1-score": 0.9151830462660894,
+      "support": 518.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "negatif",
+    "neutre",
+    "positif"
+  ],
+  "confusion_matrix_rows_actual_columns_predicted": [
+    [
+      159,
+      9,
+      6
+    ],
+    [
+      7,
+      126,
+      6
+    ],
+    [
+      13,
+      3,
+      189
+    ]
+  ]
+}

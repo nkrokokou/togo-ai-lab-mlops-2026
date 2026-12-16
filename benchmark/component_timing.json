@@ -1,0 +1,349 @@
+{
+  "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+  "actual_logical_processors": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sqlite_version": "3.55.0",
+  "method": {
+    "samples_per_round": 600,
+    "warmup_requests_excluded_per_round": 12,
+    "round_order": [
+      1,
+      8,
+      32,
+      32,
+      8,
+      1
+    ],
+    "percentile_method": "p50 median, p95 nearest rank",
+    "sqlite_span": "existing record_prediction, including opening, insertion, commit and close",
+    "http_included": false,
+    "scheduler_queue_wait_included": false
+  },
+  "concurrency_levels": {
+    "1": {
+      "attempts": 1200,
+      "durable_predictions": 1200,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 1200,
+        "p50_ms": 2.08585,
+        "p95_ms": 2.7174,
+        "max_ms": 25.3824
+      },
+      "sqlite_all_attempts": {
+        "n": 1200,
+        "p50_ms": 13.27595,
+        "p95_ms": 65.1097,
+        "max_ms": 231.2511
+      },
+      "sqlite_success_only": {
+        "n": 1200,
+        "p50_ms": 13.27595,
+        "p95_ms": 65.1097,
+        "max_ms": 231.2511
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 1200,
+        "p50_ms": 15.4879,
+        "p95_ms": 66.6058,
+        "max_ms": 232.5856
+      }
+    },
+    "8": {
+      "attempts": 1200,
+      "durable_predictions": 1200,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 1200,
+        "p50_ms": 2.08575,
+        "p95_ms": 2.6613,
+        "max_ms": 21.5788
+      },
+      "sqlite_all_attempts": {
+        "n": 1200,
+        "p50_ms": 27.16275,
+        "p95_ms": 193.404,
+        "max_ms": 2332.1372
+      },
+      "sqlite_success_only": {
+        "n": 1200,
+        "p50_ms": 27.16275,
+        "p95_ms": 193.404,
+        "max_ms": 2332.1372
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 1200,
+        "p50_ms": 29.30365,
+        "p95_ms": 195.5607,
+        "max_ms": 2333.9184
+      }
+    },
+    "32": {
+      "attempts": 1200,
+      "durable_predictions": 1194,
+      "sqlite_errors": 6,
+      "error_types": {
+        "database is locked": 6
+      },
+      "inference": {
+        "n": 1200,
+        "p50_ms": 2.1057,
+        "p95_ms": 3.1496,
+        "max_ms": 18.3728
+      },
+      "sqlite_all_attempts": {
+        "n": 1200,
+        "p50_ms": 29.38665,
+        "p95_ms": 1589.4234,
+        "max_ms": 5671.994
+      },
+      "sqlite_success_only": {
+        "n": 1194,
+        "p50_ms": 28.9685,
+        "p95_ms": 1537.7208,
+        "max_ms": 5597.0136
+      },
+      "sqlite_failed_only": {
+        "n": 6,
+        "p50_ms": 5635.52575,
+        "p95_ms": 5671.994,
+        "max_ms": 5671.994
+      },
+      "two_steps_wall_time": {
+        "n": 1200,
+        "p50_ms": 31.62185,
+        "p95_ms": 1591.3749,
+        "max_ms": 5677.4892
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "concurrent_threads": 1,
+      "elapsed_seconds": 14.6774165,
+      "verified_sqlite_rows": 600,
+      "attempts": 600,
+      "durable_predictions": 600,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 600,
+        "p50_ms": 1.9828,
+        "p95_ms": 2.6445,
+        "max_ms": 25.3824
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 13.7427,
+        "p95_ms": 73.4655,
+        "max_ms": 231.2511
+      },
+      "sqlite_success_only": {
+        "n": 600,
+        "p50_ms": 13.7427,
+        "p95_ms": 73.4655,
+        "max_ms": 231.2511
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 15.8988,
+        "p95_ms": 74.9823,
+        "max_ms": 232.5856
+      }
+    },
+    {
+      "round": 2,
+      "concurrent_threads": 8,
+      "elapsed_seconds": 5.2602639,
+      "verified_sqlite_rows": 600,
+      "attempts": 600,
+      "durable_predictions": 600,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 600,
+        "p50_ms": 2.05545,
+        "p95_ms": 2.7058,
+        "max_ms": 21.5788
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 26.58855,
+        "p95_ms": 212.6075,
+        "max_ms": 2128.9042
+      },
+      "sqlite_success_only": {
+        "n": 600,
+        "p50_ms": 26.58855,
+        "p95_ms": 212.6075,
+        "max_ms": 2128.9042
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 28.91745,
+        "p95_ms": 215.0409,
+        "max_ms": 2130.3239
+      }
+    },
+    {
+      "round": 3,
+      "concurrent_threads": 32,
+      "elapsed_seconds": 5.6212076,
+      "verified_sqlite_rows": 600,
+      "attempts": 600,
+      "durable_predictions": 600,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 600,
+        "p50_ms": 2.1148,
+        "p95_ms": 3.1004,
+        "max_ms": 18.3728
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 28.79065,
+        "p95_ms": 1558.7549,
+        "max_ms": 5323.9431
+      },
+      "sqlite_success_only": {
+        "n": 600,
+        "p50_ms": 28.79065,
+        "p95_ms": 1558.7549,
+        "max_ms": 5323.9431
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 31.3996,
+        "p95_ms": 1560.7426,
+        "max_ms": 5326.2493
+      }
+    },
+    {
+      "round": 4,
+      "concurrent_threads": 32,
+      "elapsed_seconds": 6.0381878,
+      "verified_sqlite_rows": 594,
+      "attempts": 600,
+      "durable_predictions": 594,
+      "sqlite_errors": 6,
+      "error_types": {
+        "database is locked": 6
+      },
+      "inference": {
+        "n": 600,
+        "p50_ms": 2.10225,
+        "p95_ms": 3.2153,
+        "max_ms": 11.8612
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 29.5446,
+        "p95_ms": 1589.4234,
+        "max_ms": 5671.994
+      },
+      "sqlite_success_only": {
+        "n": 594,
+        "p50_ms": 29.38665,
+        "p95_ms": 1396.5068,
+        "max_ms": 5597.0136
+      },
+      "sqlite_failed_only": {
+        "n": 6,
+        "p50_ms": 5635.52575,
+        "p95_ms": 5671.994,
+        "max_ms": 5671.994
+      },
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 31.62745,
+        "p95_ms": 1591.3749,
+        "max_ms": 5677.4892
+      }
+    },
+    {
+      "round": 5,
+      "concurrent_threads": 8,
+      "elapsed_seconds": 5.7172117,
+      "verified_sqlite_rows": 600,
+      "attempts": 600,
+      "durable_predictions": 600,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 600,
+        "p50_ms": 2.11665,
+        "p95_ms": 2.6402,
+        "max_ms": 7.751
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 27.8341,
+        "p95_ms": 156.6289,
+        "max_ms": 2332.1372
+      },
+      "sqlite_success_only": {
+        "n": 600,
+        "p50_ms": 27.8341,
+        "p95_ms": 156.6289,
+        "max_ms": 2332.1372
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 29.84955,
+        "p95_ms": 159.016,
+        "max_ms": 2333.9184
+      }
+    },
+    {
+      "round": 6,
+      "concurrent_threads": 1,
+      "elapsed_seconds": 10.2286179,
+      "verified_sqlite_rows": 600,
+      "attempts": 600,
+      "durable_predictions": 600,
+      "sqlite_errors": 0,
+      "error_types": {},
+      "inference": {
+        "n": 600,
+        "p50_ms": 2.19915,
+        "p95_ms": 2.7343,
+        "max_ms": 19.06
+      },
+      "sqlite_all_attempts": {
+        "n": 600,
+        "p50_ms": 12.42205,
+        "p95_ms": 24.6039,
+        "max_ms": 141.5929
+      },
+      "sqlite_success_only": {
+        "n": 600,
+        "p50_ms": 12.42205,
+        "p95_ms": 24.6039,
+        "max_ms": 141.5929
+      },
+      "sqlite_failed_only": null,
+      "two_steps_wall_time": {
+        "n": 600,
+        "p50_ms": 14.55125,
+        "p95_ms": 27.3464,
+        "max_ms": 143.6329
+      }
+    }
+  ],
+  "job_committed_memory_limit_bytes": 8589934592,
+  "verified_sqlite_rows": 3594
+}

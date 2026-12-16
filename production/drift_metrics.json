@@ -1,0 +1,638 @@
+{
+  "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+  "training_dataset_sha256": "4a13d159f7954b9c5378acd74b8bffbe61f5c7a7b63878716e2a02e52a4c76c1",
+  "production_dataset_sha256": "63002668ad105446d68c877195095f42339a447a961f2e9aa723e03770e6cbea",
+  "profiles": {
+    "training": {
+      "rows": 3442,
+      "categories": {
+        "service": {
+          "Permis de conduire": 487,
+          "Acte de naissance": 467,
+          "Création d'entreprise": 501,
+          "Paiement des impôts en ligne": 488,
+          "Certificat de nationalité": 512,
+          "Demande de casier judiciaire": 503,
+          "Carte grise": 484
+        },
+        "canal": {
+          "web": 1552,
+          "mobile": 1232,
+          "ussd": 369,
+          "import_sms": 289
+        },
+        "prediction": {
+          "positif": 1317,
+          "negatif": 1207,
+          "neutre": 918
+        }
+      },
+      "vocabulary_breakdown": {
+        "service": {
+          "Acte de naissance": {
+            "rows": 467,
+            "tokens": 6070,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Carte grise": {
+            "rows": 484,
+            "tokens": 5952,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Certificat de nationalité": {
+            "rows": 512,
+            "tokens": 6601,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Création d'entreprise": {
+            "rows": 501,
+            "tokens": 5989,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Demande de casier judiciaire": {
+            "rows": 503,
+            "tokens": 6392,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Paiement des impôts en ligne": {
+            "rows": 488,
+            "tokens": 6798,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Permis de conduire": {
+            "rows": 487,
+            "tokens": 6128,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          }
+        },
+        "canal": {
+          "import_sms": {
+            "rows": 289,
+            "tokens": 3700,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "mobile": {
+            "rows": 1232,
+            "tokens": 15494,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "ussd": {
+            "rows": 369,
+            "tokens": 4816,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "web": {
+            "rows": 1552,
+            "tokens": 19920,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          }
+        }
+      },
+      "missing_texts": 0,
+      "token_count": 43930,
+      "median_tokens": 12.0,
+      "p90_tokens": 19.0,
+      "unknown_token_count": 0,
+      "unknown_token_share": 0.0,
+      "rows_with_unknown_token": 0,
+      "rows_with_empty_vector": 0
+    },
+    "2026-09": {
+      "rows": 518,
+      "categories": {
+        "service": {
+          "Certificat de nationalité": 77,
+          "Acte de naissance": 95,
+          "Création d'entreprise": 80,
+          "Carte grise": 69,
+          "Demande de casier judiciaire": 59,
+          "Permis de conduire": 70,
+          "Paiement des impôts en ligne": 68
+        },
+        "canal": {
+          "mobile": 182,
+          "web": 242,
+          "ussd": 59,
+          "import_sms": 35
+        },
+        "prediction": {
+          "negatif": 179,
+          "neutre": 138,
+          "positif": 201
+        }
+      },
+      "vocabulary_breakdown": {
+        "service": {
+          "Acte de naissance": {
+            "rows": 95,
+            "tokens": 1137,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Carte grise": {
+            "rows": 69,
+            "tokens": 808,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Certificat de nationalité": {
+            "rows": 77,
+            "tokens": 939,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Création d'entreprise": {
+            "rows": 80,
+            "tokens": 890,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Demande de casier judiciaire": {
+            "rows": 59,
+            "tokens": 723,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Paiement des impôts en ligne": {
+            "rows": 68,
+            "tokens": 865,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "Permis de conduire": {
+            "rows": 70,
+            "tokens": 853,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          }
+        },
+        "canal": {
+          "import_sms": {
+            "rows": 35,
+            "tokens": 369,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "mobile": {
+            "rows": 182,
+            "tokens": 2277,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "ussd": {
+            "rows": 59,
+            "tokens": 726,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          },
+          "web": {
+            "rows": 242,
+            "tokens": 2843,
+            "unknown_tokens": 0,
+            "unknown_token_share": 0.0
+          }
+        }
+      },
+      "missing_texts": 0,
+      "token_count": 6215,
+      "median_tokens": 11.0,
+      "p90_tokens": 18.0,
+      "unknown_token_count": 0,
+      "unknown_token_share": 0.0,
+      "rows_with_unknown_token": 0,
+      "rows_with_empty_vector": 0
+    },
+    "2026-10": {
+      "rows": 804,
+      "categories": {
+        "service": {
+          "Permis de conduire": 78,
+          "Demande de casier judiciaire": 81,
+          "Carte grise": 78,
+          "Paiement des impôts en ligne": 90,
+          "Inscription scolaire en ligne": 219,
+          "Acte de naissance": 91,
+          "Certificat de nationalité": 83,
+          "Création d'entreprise": 84
+        },
+        "canal": {
+          "ussd": 73,
+          "web": 312,
+          "mobile": 239,
+          "import_sms": 180
+        },
+        "prediction": {
+          "neutre": 219,
+          "positif": 283,
+          "negatif": 302
+        }
+      },
+      "vocabulary_breakdown": {
+        "service": {
+          "Acte de naissance": {
+            "rows": 91,
+            "tokens": 1109,
+            "unknown_tokens": 28,
+            "unknown_token_share": 0.025247971145175834
+          },
+          "Carte grise": {
+            "rows": 78,
+            "tokens": 940,
+            "unknown_tokens": 13,
+            "unknown_token_share": 0.013829787234042552
+          },
+          "Certificat de nationalité": {
+            "rows": 83,
+            "tokens": 906,
+            "unknown_tokens": 39,
+            "unknown_token_share": 0.04304635761589404
+          },
+          "Création d'entreprise": {
+            "rows": 84,
+            "tokens": 1000,
+            "unknown_tokens": 42,
+            "unknown_token_share": 0.042
+          },
+          "Demande de casier judiciaire": {
+            "rows": 81,
+            "tokens": 1086,
+            "unknown_tokens": 28,
+            "unknown_token_share": 0.02578268876611418
+          },
+          "Inscription scolaire en ligne": {
+            "rows": 219,
+            "tokens": 3569,
+            "unknown_tokens": 913,
+            "unknown_token_share": 0.2558139534883721
+          },
+          "Paiement des impôts en ligne": {
+            "rows": 90,
+            "tokens": 1151,
+            "unknown_tokens": 44,
+            "unknown_token_share": 0.038227628149435276
+          },
+          "Permis de conduire": {
+            "rows": 78,
+            "tokens": 938,
+            "unknown_tokens": 28,
+            "unknown_token_share": 0.029850746268656716
+          }
+        },
+        "canal": {
+          "import_sms": {
+            "rows": 180,
+            "tokens": 2409,
+            "unknown_tokens": 501,
+            "unknown_token_share": 0.20797011207970112
+          },
+          "mobile": {
+            "rows": 239,
+            "tokens": 3178,
+            "unknown_tokens": 214,
+            "unknown_token_share": 0.06733794839521712
+          },
+          "ussd": {
+            "rows": 73,
+            "tokens": 974,
+            "unknown_tokens": 102,
+            "unknown_token_share": 0.10472279260780287
+          },
+          "web": {
+            "rows": 312,
+            "tokens": 4138,
+            "unknown_tokens": 318,
+            "unknown_token_share": 0.07684871918801353
+          }
+        }
+      },
+      "missing_texts": 0,
+      "token_count": 10699,
+      "median_tokens": 13.0,
+      "p90_tokens": 20.0,
+      "unknown_token_count": 1135,
+      "unknown_token_share": 0.10608468081129077,
+      "rows_with_unknown_token": 290,
+      "rows_with_empty_vector": 0
+    },
+    "2026-11": {
+      "rows": 696,
+      "categories": {
+        "service": {
+          "Inscription scolaire en ligne": 175,
+          "Acte de naissance": 73,
+          "Carte grise": 75,
+          "Paiement des impôts en ligne": 84,
+          "Création d'entreprise": 72,
+          "Permis de conduire": 78,
+          "Certificat de nationalité": 70,
+          "Demande de casier judiciaire": 69
+        },
+        "canal": {
+          "web": 264,
+          "import_sms": 160,
+          "mobile": 199,
+          "ussd": 73
+        },
+        "prediction": {
+          "negatif": 293,
+          "neutre": 196,
+          "positif": 207
+        }
+      },
+      "vocabulary_breakdown": {
+        "service": {
+          "Acte de naissance": {
+            "rows": 73,
+            "tokens": 856,
+            "unknown_tokens": 24,
+            "unknown_token_share": 0.028037383177570093
+          },
+          "Carte grise": {
+            "rows": 75,
+            "tokens": 889,
+            "unknown_tokens": 21,
+            "unknown_token_share": 0.023622047244094488
+          },
+          "Certificat de nationalité": {
+            "rows": 70,
+            "tokens": 820,
+            "unknown_tokens": 34,
+            "unknown_token_share": 0.041463414634146344
+          },
+          "Création d'entreprise": {
+            "rows": 72,
+            "tokens": 833,
+            "unknown_tokens": 34,
+            "unknown_token_share": 0.04081632653061224
+          },
+          "Demande de casier judiciaire": {
+            "rows": 69,
+            "tokens": 860,
+            "unknown_tokens": 18,
+            "unknown_token_share": 0.020930232558139535
+          },
+          "Inscription scolaire en ligne": {
+            "rows": 175,
+            "tokens": 2889,
+            "unknown_tokens": 723,
+            "unknown_token_share": 0.2502596053997923
+          },
+          "Paiement des impôts en ligne": {
+            "rows": 84,
+            "tokens": 1060,
+            "unknown_tokens": 31,
+            "unknown_token_share": 0.029245283018867925
+          },
+          "Permis de conduire": {
+            "rows": 78,
+            "tokens": 925,
+            "unknown_tokens": 24,
+            "unknown_token_share": 0.025945945945945945
+          }
+        },
+        "canal": {
+          "import_sms": {
+            "rows": 160,
+            "tokens": 2131,
+            "unknown_tokens": 384,
+            "unknown_token_share": 0.18019709056780855
+          },
+          "mobile": {
+            "rows": 199,
+            "tokens": 2649,
+            "unknown_tokens": 176,
+            "unknown_token_share": 0.06644016610041525
+          },
+          "ussd": {
+            "rows": 73,
+            "tokens": 974,
+            "unknown_tokens": 98,
+            "unknown_token_share": 0.10061601642710473
+          },
+          "web": {
+            "rows": 264,
+            "tokens": 3378,
+            "unknown_tokens": 251,
+            "unknown_token_share": 0.07430432208407342
+          }
+        }
+      },
+      "missing_texts": 0,
+      "token_count": 9132,
+      "median_tokens": 13.0,
+      "p90_tokens": 20.0,
+      "unknown_token_count": 909,
+      "unknown_token_share": 0.09954007884362681,
+      "rows_with_unknown_token": 238,
+      "rows_with_empty_vector": 0
+    }
+  },
+  "comparisons": [
+    {
+      "from": "training",
+      "to": "2026-10",
+      "categories": {
+        "service": {
+          "total_variation": 0.27238805970149255,
+          "share_change_pp": {
+            "Acte de naissance": -2.249285241427955,
+            "Carte grise": -4.360099560304231,
+            "Certificat de nationalité": -4.5516895476134716,
+            "Création d'entreprise": -4.107729799578516,
+            "Demande de casier judiciaire": -4.53896988040622,
+            "Inscription scolaire en ligne": 27.238805970149254,
+            "Paiement des impôts en ligne": -2.9837737518103826,
+            "Permis de conduire": -4.447258189008474
+          }
+        },
+        "canal": {
+          "total_variation": 0.13991778469650584,
+          "share_change_pp": {
+            "import_sms": 13.991778469650583,
+            "mobile": -6.066775362004617,
+            "ussd": -1.6409093405719806,
+            "web": -6.284093767073983
+          }
+        },
+        "prediction": {
+          "total_variation": 0.030636330260377403,
+          "share_change_pp": {
+            "negatif": 2.4953674393864533,
+            "neutre": 0.5682655866512898,
+            "positif": -3.0636330260377376
+          }
+        }
+      },
+      "median_tokens_change": 1.0,
+      "p90_tokens_change": 1.0,
+      "unknown_tokens_change_pp": 10.608468081129077
+    },
+    {
+      "from": "training",
+      "to": "2026-11",
+      "categories": {
+        "service": {
+          "total_variation": 0.25143678160919536,
+          "share_change_pp": {
+            "Acte de naissance": -3.079187454500523,
+            "Carte grise": -3.285730028652148,
+            "Certificat de nationalité": -4.81760136782277,
+            "Création d'entreprise": -4.21066340740147,
+            "Demande de casier judiciaire": -4.699803642629585,
+            "Inscription scolaire en ligne": 25.143678160919542,
+            "Paiement des impôts en ligne": -2.1088380853152717,
+            "Permis de conduire": -2.941854174597769
+          }
+        },
+        "canal": {
+          "total_variation": 0.14592224515284485,
+          "share_change_pp": {
+            "import_sms": 14.592224515284485,
+            "mobile": -7.2011894982200895,
+            "ussd": -0.23200558349529554,
+            "web": -7.159029433569097
+          }
+        },
+        "prediction": {
+          "total_variation": 0.08521258690817288,
+          "share_change_pp": {
+            "negatif": 7.030879534085371,
+            "neutre": 1.4903791567319191,
+            "positif": -8.521258690817286
+          }
+        }
+      },
+      "median_tokens_change": 1.0,
+      "p90_tokens_change": 1.0,
+      "unknown_tokens_change_pp": 9.954007884362682
+    },
+    {
+      "from": "2026-09",
+      "to": "2026-10",
+      "categories": {
+        "service": {
+          "total_variation": 0.27238805970149255,
+          "share_change_pp": {
+            "Acte de naissance": -7.021360379569335,
+            "Carte grise": -3.6189707831498885,
+            "Certificat de nationalité": -4.541481780287751,
+            "Création d'entreprise": -4.9962542499855935,
+            "Demande de casier judiciaire": -1.3153345242897476,
+            "Inscription scolaire en ligne": 27.238805970149254,
+            "Paiement des impôts en ligne": -1.933383276666857,
+            "Permis de conduire": -3.812020976200081
+          }
+        },
+        "canal": {
+          "total_variation": 0.1563130294473578,
+          "share_change_pp": {
+            "import_sms": 15.631302944735781,
+            "mobile": -5.408766975931156,
+            "ussd": -2.310359399911638,
+            "web": -7.912176568892987
+          }
+        },
+        "prediction": {
+          "total_variation": 0.03604083827964427,
+          "share_change_pp": {
+            "negatif": 3.0062044987418157,
+            "neutre": 0.5978793292226114,
+            "positif": -3.604083827964427
+          }
+        }
+      },
+      "median_tokens_change": 2.0,
+      "p90_tokens_change": 2.0,
+      "unknown_tokens_change_pp": 10.608468081129077
+    },
+    {
+      "from": "2026-09",
+      "to": "2026-11",
+      "categories": {
+        "service": {
+          "total_variation": 0.2514367816091954,
+          "share_change_pp": {
+            "Acte de naissance": -7.851262592641903,
+            "Carte grise": -2.544601251497805,
+            "Certificat de nationalité": -4.80739360049705,
+            "Création d'entreprise": -5.099187857808547,
+            "Demande de casier judiciaire": -1.4761682865131132,
+            "Inscription scolaire en ligne": 25.143678160919542,
+            "Paiement des impôts en ligne": -1.0584476101717464,
+            "Permis de conduire": -2.306616961789376
+          }
+        },
+        "canal": {
+          "total_variation": 0.16231748990369682,
+          "share_change_pp": {
+            "import_sms": 16.23174899036968,
+            "mobile": -6.543181112146629,
+            "ussd": -0.9014556428349529,
+            "web": -8.7871122353881
+          }
+        },
+        "prediction": {
+          "total_variation": 0.09061709492743975,
+          "share_change_pp": {
+            "negatif": 7.541716593440734,
+            "neutre": 1.5199928993032408,
+            "positif": -9.061709492743974
+          }
+        }
+      },
+      "median_tokens_change": 2.0,
+      "p90_tokens_change": 2.0,
+      "unknown_tokens_change_pp": 9.954007884362682
+    },
+    {
+      "from": "2026-10",
+      "to": "2026-11",
+      "categories": {
+        "service": {
+          "total_variation": 0.03454709212557899,
+          "share_change_pp": {
+            "Acte de naissance": -0.8299022130725684,
+            "Carte grise": 1.0743695316520836,
+            "Certificat de nationalité": -0.2659118202092983,
+            "Création d'entreprise": -0.10293360782295397,
+            "Demande de casier judiciaire": -0.16083376222336548,
+            "Inscription scolaire en ligne": -2.095127809229713,
+            "Paiement des impôts en ligne": 0.8749356664951108,
+            "Permis de conduire": 1.505404014410705
+          }
+        },
+        "canal": {
+          "total_variation": 0.020093498027105847,
+          "share_change_pp": {
+            "import_sms": 0.6004460456338984,
+            "mobile": -1.1344141362154725,
+            "ussd": 1.408903757076685,
+            "web": -0.8749356664951136
+          }
+        },
+        "prediction": {
+          "total_variation": 0.054576256647795474,
+          "share_change_pp": {
+            "negatif": 4.535512094698918,
+            "neutre": 0.9221135700806293,
+            "positif": -5.457625664779547
+          }
+        }
+      },
+      "median_tokens_change": 0.0,
+      "p90_tokens_change": 0.0,
+      "unknown_tokens_change_pp": -0.654460196766396
+    }
+  ]
+}

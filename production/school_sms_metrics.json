@@ -1,0 +1,838 @@
+{
+  "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+  "groups": {
+    "other_services_other_channels": {
+      "opinions": 855,
+      "tokens": 10333,
+      "unknown_tokens": 0,
+      "unknown_token_share": 0.0,
+      "opinions_with_unknown": 0,
+      "predictions": {
+        "neutre": 247,
+        "positif": 308,
+        "negatif": 300
+      },
+      "responses": 474,
+      "without_response": 381,
+      "response_rate": 0.5543859649122806,
+      "csat_scores": {
+        "3": 61,
+        "5": 134,
+        "2": 93,
+        "4": 78,
+        "1": 108
+      },
+      "csat_by_prediction": {
+        "neutre": {
+          "3": 53,
+          "5": 7,
+          "4": 29,
+          "2": 37,
+          "1": 1
+        },
+        "positif": {
+          "5": 125,
+          "4": 45,
+          "3": 3,
+          "2": 3,
+          "1": 1
+        },
+        "negatif": {
+          "2": 53,
+          "1": 106,
+          "4": 4,
+          "3": 5,
+          "5": 2
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "without_unknown": {
+          "3": 61,
+          "5": 134,
+          "2": 93,
+          "4": 78,
+          "1": 108
+        }
+      },
+      "frequent_unknown_tokens": []
+    },
+    "other_services_sms": {
+      "opinions": 251,
+      "tokens": 3040,
+      "unknown_tokens": 408,
+      "unknown_token_share": 0.13421052631578947,
+      "opinions_with_unknown": 163,
+      "predictions": {
+        "negatif": 83,
+        "positif": 91,
+        "neutre": 77
+      },
+      "responses": 121,
+      "without_response": 130,
+      "response_rate": 0.4820717131474104,
+      "csat_scores": {
+        "4": 28,
+        "2": 24,
+        "5": 33,
+        "1": 22,
+        "3": 14
+      },
+      "csat_by_prediction": {
+        "positif": {
+          "4": 16,
+          "2": 2,
+          "5": 28,
+          "1": 1
+        },
+        "negatif": {
+          "2": 13,
+          "1": 19,
+          "5": 3
+        },
+        "neutre": {
+          "4": 12,
+          "3": 14,
+          "2": 9,
+          "5": 2,
+          "1": 2
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "without_unknown": {
+          "4": 8,
+          "5": 12,
+          "1": 8,
+          "2": 8,
+          "3": 4
+        },
+        "with_unknown": {
+          "2": 16,
+          "4": 20,
+          "1": 14,
+          "3": 10,
+          "5": 21
+        }
+      },
+      "frequent_unknown_tokens": [
+        {
+          "token": "tra",
+          "occurrences": 36,
+          "opinions": 34
+        },
+        {
+          "token": "reau",
+          "occurrences": 26,
+          "opinions": 25
+        },
+        {
+          "token": "craation",
+          "occurrences": 21,
+          "opinions": 21
+        },
+        {
+          "token": "damarche",
+          "occurrences": 20,
+          "opinions": 20
+        },
+        {
+          "token": "nationalita",
+          "occurrences": 18,
+          "opinions": 18
+        },
+        {
+          "token": "dalai",
+          "occurrences": 17,
+          "opinions": 17
+        },
+        {
+          "token": "apra",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "ces",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "daja",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "impa",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "pia",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "ts",
+          "occurrences": 14,
+          "opinions": 14
+        },
+        {
+          "token": "aquipe",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "raactivita",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "procadure",
+          "occurrences": 11,
+          "opinions": 11
+        },
+        {
+          "token": "agraablement",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "ata",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "durae",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "validita",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "talacharger",
+          "occurrences": 9,
+          "opinions": 9
+        }
+      ]
+    },
+    "school_other_channels": {
+      "opinions": 305,
+      "tokens": 4958,
+      "unknown_tokens": 1159,
+      "unknown_token_share": 0.23376361436062928,
+      "opinions_with_unknown": 278,
+      "predictions": {
+        "negatif": 165,
+        "neutre": 69,
+        "positif": 71
+      },
+      "responses": 170,
+      "without_response": 135,
+      "response_rate": 0.5573770491803278,
+      "csat_scores": {
+        "1": 62,
+        "2": 52,
+        "4": 20,
+        "3": 16,
+        "5": 20
+      },
+      "csat_by_prediction": {
+        "negatif": {
+          "1": 57,
+          "2": 33,
+          "4": 2,
+          "3": 1
+        },
+        "neutre": {
+          "2": 17,
+          "3": 12,
+          "4": 5,
+          "1": 4,
+          "5": 1
+        },
+        "positif": {
+          "4": 13,
+          "5": 19,
+          "2": 2,
+          "3": 3,
+          "1": 1
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "with_unknown": {
+          "1": 62,
+          "2": 47,
+          "4": 15,
+          "3": 11,
+          "5": 20
+        },
+        "without_unknown": {
+          "3": 5,
+          "2": 5,
+          "4": 5
+        }
+      },
+      "frequent_unknown_tokens": [
+        {
+          "token": "inscription",
+          "occurrences": 240,
+          "opinions": 197
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 156,
+          "opinions": 156
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 48,
+          "opinions": 48
+        },
+        {
+          "token": "ne",
+          "occurrences": 48,
+          "opinions": 48
+        },
+        {
+          "token": "choisir",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "depuis",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "etablissement",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "portail",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "rentree",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "sature",
+          "occurrences": 47,
+          "opinions": 47
+        },
+        {
+          "token": "eleve",
+          "occurrences": 39,
+          "opinions": 39
+        },
+        {
+          "token": "numero",
+          "occurrences": 39,
+          "opinions": 39
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 39,
+          "opinions": 39
+        },
+        {
+          "token": "dix",
+          "occurrences": 36,
+          "opinions": 36
+        },
+        {
+          "token": "faite",
+          "occurrences": 36,
+          "opinions": 36
+        },
+        {
+          "token": "fils",
+          "occurrences": 36,
+          "opinions": 36
+        },
+        {
+          "token": "minutes",
+          "occurrences": 36,
+          "opinions": 36
+        },
+        {
+          "token": "besoin",
+          "occurrences": 31,
+          "opinions": 31
+        },
+        {
+          "token": "ecole",
+          "occurrences": 31,
+          "opinions": 31
+        },
+        {
+          "token": "plus",
+          "occurrences": 31,
+          "opinions": 31
+        }
+      ]
+    },
+    "school_sms": {
+      "opinions": 89,
+      "tokens": 1500,
+      "unknown_tokens": 477,
+      "unknown_token_share": 0.318,
+      "opinions_with_unknown": 87,
+      "predictions": {
+        "negatif": 47,
+        "neutre": 22,
+        "positif": 20
+      },
+      "responses": 48,
+      "without_response": 41,
+      "response_rate": 0.5393258426966292,
+      "csat_scores": {
+        "1": 24,
+        "2": 7,
+        "5": 8,
+        "4": 5,
+        "3": 4
+      },
+      "csat_by_prediction": {
+        "negatif": {
+          "1": 19,
+          "2": 2
+        },
+        "neutre": {
+          "1": 2,
+          "2": 4,
+          "3": 4,
+          "5": 1,
+          "4": 1
+        },
+        "positif": {
+          "5": 7,
+          "4": 4,
+          "1": 3,
+          "2": 1
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "with_unknown": {
+          "1": 24,
+          "2": 7,
+          "5": 8,
+          "4": 5,
+          "3": 2
+        },
+        "without_unknown": {
+          "3": 2
+        }
+      },
+      "frequent_unknown_tokens": [
+        {
+          "token": "inscription",
+          "occurrences": 72,
+          "opinions": 62
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 43,
+          "opinions": 43
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 17,
+          "opinions": 17
+        },
+        {
+          "token": "ne",
+          "occurrences": 17,
+          "opinions": 17
+        },
+        {
+          "token": "daja",
+          "occurrences": 16,
+          "opinions": 16
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 13,
+          "opinions": 13
+        },
+        {
+          "token": "dix",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "faite",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "fils",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "minutes",
+          "occurrences": 12,
+          "opinions": 12
+        },
+        {
+          "token": "ces",
+          "occurrences": 11,
+          "opinions": 11
+        },
+        {
+          "token": "pia",
+          "occurrences": 11,
+          "opinions": 11
+        },
+        {
+          "token": "reau",
+          "occurrences": 11,
+          "opinions": 11
+        },
+        {
+          "token": "choisir",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "depuis",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "portail",
+          "occurrences": 10,
+          "opinions": 10
+        },
+        {
+          "token": "ala",
+          "occurrences": 9,
+          "opinions": 9
+        },
+        {
+          "token": "atablissement",
+          "occurrences": 9,
+          "opinions": 9
+        },
+        {
+          "token": "numaro",
+          "occurrences": 9,
+          "opinions": 9
+        },
+        {
+          "token": "tra",
+          "occurrences": 9,
+          "opinions": 9
+        }
+      ]
+    },
+    "school_sms_2026-10": {
+      "opinions": 52,
+      "tokens": 879,
+      "unknown_tokens": 279,
+      "unknown_token_share": 0.3174061433447099,
+      "opinions_with_unknown": 51,
+      "predictions": {
+        "negatif": 24,
+        "neutre": 17,
+        "positif": 11
+      },
+      "responses": 34,
+      "without_response": 18,
+      "response_rate": 0.6538461538461539,
+      "csat_scores": {
+        "1": 17,
+        "2": 5,
+        "5": 5,
+        "4": 4,
+        "3": 3
+      },
+      "csat_by_prediction": {
+        "negatif": {
+          "1": 13
+        },
+        "neutre": {
+          "1": 2,
+          "2": 4,
+          "3": 3,
+          "5": 1,
+          "4": 1
+        },
+        "positif": {
+          "5": 4,
+          "4": 3,
+          "1": 2,
+          "2": 1
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "with_unknown": {
+          "1": 17,
+          "2": 5,
+          "5": 5,
+          "4": 4,
+          "3": 2
+        },
+        "without_unknown": {
+          "3": 1
+        }
+      },
+      "frequent_unknown_tokens": [
+        {
+          "token": "inscription",
+          "occurrences": 40,
+          "opinions": 37
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 28,
+          "opinions": 28
+        },
+        {
+          "token": "daja",
+          "occurrences": 13,
+          "opinions": 13
+        },
+        {
+          "token": "atablissement",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "ces",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "choisir",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "ne",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "pia",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "tra",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "reau",
+          "occurrences": 7,
+          "opinions": 7
+        },
+        {
+          "token": "besoin",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "envoyae",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "plus",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "queue",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "acole",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "ala",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "numaro",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "ve",
+          "occurrences": 5,
+          "opinions": 5
+        }
+      ]
+    },
+    "school_sms_2026-11": {
+      "opinions": 37,
+      "tokens": 621,
+      "unknown_tokens": 198,
+      "unknown_token_share": 0.3188405797101449,
+      "opinions_with_unknown": 36,
+      "predictions": {
+        "negatif": 23,
+        "neutre": 5,
+        "positif": 9
+      },
+      "responses": 14,
+      "without_response": 23,
+      "response_rate": 0.3783783783783784,
+      "csat_scores": {
+        "1": 7,
+        "5": 3,
+        "4": 1,
+        "3": 1,
+        "2": 2
+      },
+      "csat_by_prediction": {
+        "negatif": {
+          "1": 6,
+          "2": 2
+        },
+        "positif": {
+          "5": 3,
+          "4": 1,
+          "1": 1
+        },
+        "neutre": {
+          "3": 1
+        }
+      },
+      "csat_by_lexical_coverage": {
+        "with_unknown": {
+          "1": 7,
+          "5": 3,
+          "4": 1,
+          "2": 2
+        },
+        "without_unknown": {
+          "3": 1
+        }
+      },
+      "frequent_unknown_tokens": [
+        {
+          "token": "inscription",
+          "occurrences": 32,
+          "opinions": 25
+        },
+        {
+          "token": "scolaire",
+          "occurrences": 15,
+          "opinions": 15
+        },
+        {
+          "token": "confirmation",
+          "occurrences": 9,
+          "opinions": 9
+        },
+        {
+          "token": "ne",
+          "occurrences": 9,
+          "opinions": 9
+        },
+        {
+          "token": "dix",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "faite",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "fils",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "minutes",
+          "occurrences": 8,
+          "opinions": 8
+        },
+        {
+          "token": "depuis",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "portail",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "raponse",
+          "occurrences": 6,
+          "opinions": 6
+        },
+        {
+          "token": "reconnu",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "rentrae",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "satura",
+          "occurrences": 5,
+          "opinions": 5
+        },
+        {
+          "token": "ala",
+          "occurrences": 4,
+          "opinions": 4
+        },
+        {
+          "token": "numaro",
+          "occurrences": 4,
+          "opinions": 4
+        },
+        {
+          "token": "reau",
+          "occurrences": 4,
+          "opinions": 4
+        },
+        {
+          "token": "ve",
+          "occurrences": 4,
+          "opinions": 4
+        },
+        {
+          "token": "ces",
+          "occurrences": 3,
+          "opinions": 3
+        },
+        {
+          "token": "daja",
+          "occurrences": 3,
+          "opinions": 3
+        }
+      ]
+    }
+  }
+}

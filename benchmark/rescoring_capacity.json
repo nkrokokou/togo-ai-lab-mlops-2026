@@ -1,0 +1,265 @@
+{
+  "api_alone": {
+    "host": {
+      "cpu": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+      "logical_processors": 8,
+      "host_physical_bytes": 17052241920,
+      "os": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.18"
+    },
+    "server_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "client_cpus": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+    "shared_job_peak_bytes": 1961787392,
+    "http": {
+      "seconds": 300,
+      "target_rps": 400,
+      "offered": 120000,
+      "sent": 113770,
+      "ok": 130,
+      "transport": 113640,
+      "http_errors": 0,
+      "dropped": 6232,
+      "p95_success_ms": 2901.9078299999996,
+      "phase_start_epoch": 1797492059.845,
+      "slices": [
+        {
+          "begin_second": 0,
+          "end_second": 30,
+          "sent": 6585,
+          "ok": 130,
+          "p95_success_ms": 2901.9078299999996
+        },
+        {
+          "begin_second": 30,
+          "end_second": 60,
+          "sent": 11405,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 60,
+          "end_second": 90,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 90,
+          "end_second": 120,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 120,
+          "end_second": 150,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 150,
+          "end_second": 180,
+          "sent": 11778,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 180,
+          "end_second": 210,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 210,
+          "end_second": 240,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 240,
+          "end_second": 270,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 270,
+          "end_second": 300,
+          "sent": 12002,
+          "ok": 0,
+          "p95_success_ms": null
+        }
+      ],
+      "sqlite_rows": 19006,
+      "ok_per_second": 0.43333333333333335,
+      "launched_failure_pct": 99.88573437637338,
+      "not_served_pct_of_offered": 99.89166666666667
+    },
+    "server_job_committed_memory_limit_bytes": 8589934592,
+    "client_on_same_host": true
+  },
+  "api_with_batch": {
+    "host": {
+      "cpu": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+      "logical_processors": 8,
+      "host_physical_bytes": 17052241920,
+      "os": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.18"
+    },
+    "server_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "client_cpus": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "model_version": "f3bb661fcbc8acd9d777a544a177389a9a9eeac5d999513b184fe6fe8059c330",
+    "shared_job_peak_bytes": 2308968448,
+    "http": {
+      "seconds": 364.233,
+      "planned_seconds": 1200,
+      "stopped_after_batch": true,
+      "target_rps": 400,
+      "offered": 145693,
+      "sent": 140820,
+      "ok": 187,
+      "transport": 140487,
+      "http_errors": 0,
+      "dropped": 4874,
+      "p95_success_ms": 2868.37252,
+      "phase_start_epoch": 1797492815.333,
+      "slices": [
+        {
+          "begin_second": 0,
+          "end_second": 30,
+          "sent": 8641,
+          "ok": 187,
+          "p95_success_ms": 2868.37252
+        },
+        {
+          "begin_second": 30,
+          "end_second": 60,
+          "sent": 11282,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 60,
+          "end_second": 90,
+          "sent": 11800,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 90,
+          "end_second": 120,
+          "sent": 11592,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 120,
+          "end_second": 150,
+          "sent": 11992,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 150,
+          "end_second": 180,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 180,
+          "end_second": 210,
+          "sent": 11918,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 210,
+          "end_second": 240,
+          "sent": 11987,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 240,
+          "end_second": 270,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 270,
+          "end_second": 300,
+          "sent": 11914,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 300,
+          "end_second": 330,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 330,
+          "end_second": 360,
+          "sent": 12000,
+          "ok": 0,
+          "p95_success_ms": null
+        },
+        {
+          "begin_second": 360,
+          "end_second": 364.233,
+          "sent": 1694,
+          "ok": 0,
+          "p95_success_ms": null
+        }
+      ],
+      "sqlite_rows": 24252,
+      "ok_per_second": 0.5134076264369236,
+      "launched_failure_pct": 99.86720636273256,
+      "not_served_pct_of_offered": 99.87164791719574
+    },
+    "batch": {
+      "started_epoch": 1797492815.3884623,
+      "finished_epoch": 1797493152.282644,
+      "load_seconds": 8.702702800001134,
+      "seconds": 336.8940356999956,
+      "rows": 2000000,
+      "verified": 2000000,
+      "rows_per_second": 5936.584765724382,
+      "verification_seconds": 26.55720779999683,
+      "start_offset_seconds": 0.05546236038208008,
+      "finish_offset_seconds": 336.9496440887451,
+      "full_overlap": true,
+      "overlap_seconds": 336.89418172836304
+    },
+    "server_job_committed_memory_limit_bytes": 8589934592,
+    "client_on_same_host": true
+  }
+}

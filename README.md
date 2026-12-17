@@ -79,4 +79,6 @@ $k6 = (Get-Command k6).Source
 - [CAPACITE.md](CAPACITE.md)
 - [DECISIONS.md](DECISIONS.md)
 
-Restent à réaliser : la livraison conteneurisée, la CI, la collecte Prometheus, le tableau de bord et les alertes, les essais après optimisation et le rescoring concurrent.
+Le [test de rescoring sous trafic](CAPACITE.md#rescoring-des-deux-millions-davis-sous-trafic) complète le benchmark. Les deux millions d’avis ont été traités en 5 min 37 s. L’API n’a pas tenu les objectifs à 400 req/s proposées.
+
+Il reste la livraison conteneurisée, la CI, la collecte Prometheus, le tableau de bord et les alertes, puis une nouvelle mesure HTTP après optimisation pour valider la cohabitation avec le batch.

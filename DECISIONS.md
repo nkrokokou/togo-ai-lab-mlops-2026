@@ -16,8 +16,8 @@ La réparation en mémoire rend plus de mots accessibles au modèle. Elle laisse
 
 ## Mesurer avant d’optimiser
 
-Le benchmark HTTP montre un écart entre les écritures durables et les réponses reçues par le client. Les chronomètres séparés confirment une forte attente dans l’étape SQLite sous concurrence, avec une inférence voisine de 3 ms au p95. Je referais la mesure avec un générateur séparé et je testerais un seul changement de persistance à la fois. L’effet d’une optimisation et celui du rescoring concurrent restent à mesurer. [Mesures de capacité](CAPACITE.md)
+Le benchmark HTTP montre un écart entre les écritures durables et les réponses reçues par le client. Les chronomètres séparés confirment une forte attente dans l’étape SQLite sous concurrence, avec une inférence voisine de 3 ms au p95. Je referais la mesure avec un générateur séparé et je testerais un seul changement de persistance à la fois. Le rescoring intégral sous trafic tient le délai en local. L’API manque déjà ses objectifs quand elle tourne seule. Il reste à mesurer l’effet du batch sur une API stabilisée. [Mesures de capacité](CAPACITE.md)
 
 ## Périmètre livré
 
-Le pipeline, l’API, le journal, le rejeu et les analyses à la demande sont disponibles. L’API expose les métriques HTTP par processus dans `/metrics`. Il reste la conteneurisation avec démarrage hors ligne, la CI, la collecte et l’agrégation des métriques, le tableau de bord, les alertes et le test du rescoring concurrent.
+Le pipeline, l’API, le journal, le rejeu et les analyses à la demande sont disponibles. L’API expose les métriques HTTP par processus dans `/metrics`. Il reste la conteneurisation avec démarrage hors ligne, la CI, la collecte et l’agrégation des métriques, le tableau de bord, les alertes et la validation des objectifs HTTP pendant le rescoring.
